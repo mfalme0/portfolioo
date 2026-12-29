@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
   },
   transpilePackages: ["three"],
   experimental: {
+    agentUpgrade: "security",
     // R3F ships three as a peer; keep it out of the server bundle where possible.
     optimizePackageImports: ["lucide-react", "@react-three/drei"],
   },
